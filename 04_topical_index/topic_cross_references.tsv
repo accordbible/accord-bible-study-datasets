@@ -1,0 +1,181 @@
+source_slug	target_slug	source_topic_en	source_topic_tc	source_topic_sc
+god_character	holiness	Character & Attributes of God	神的屬性與慈愛信實	神的属性与慈爱信实
+god_character	love_of_god	Character & Attributes of God	神的屬性與慈愛信實	神的属性与慈爱信实
+god_character	sovereignty	Character & Attributes of God	神的屬性與慈愛信實	神的属性与慈爱信实
+creation	image_of_god	Creation & Stewardship of Earth	創造與大地管家職分	创造与大地管家职分
+creation	sabbath	Creation & Stewardship of Earth	創造與大地管家職分	创造与大地管家职分
+creation	sovereignty	Creation & Stewardship of Earth	創造與大地管家職分	创造与大地管家职分
+image_of_god	creation	Image of God & Human Dignity	神的形像與人的尊嚴	神的形像与人的尊严
+image_of_god	justice	Image of God & Human Dignity	神的形像與人的尊嚴	神的形像与人的尊严
+image_of_god	love_neighbor	Image of God & Human Dignity	神的形像與人的尊嚴	神的形像与人的尊严
+scripture	wisdom	Scripture & the Word of God	聖經與神的話語	圣经与神的话语
+scripture	truth	Scripture & the Word of God	聖經與神的話語	圣经与神的话语
+scripture	discipleship	Scripture & the Word of God	聖經與神的話語	圣经与神的话语
+trinity	christ_deity	Father, Son & Holy Spirit	聖父、聖子與聖靈	圣父、圣子与圣灵
+trinity	holy_spirit	Father, Son & Holy Spirit	聖父、聖子與聖靈	圣父、圣子与圣灵
+trinity	god_character	Father, Son & Holy Spirit	聖父、聖子與聖靈	圣父、圣子与圣灵
+christ_deity	trinity	Person & Supremacy of Christ	基督的神性與至高主權	基督的神性与至高主权
+christ_deity	atonement	Person & Supremacy of Christ	基督的神性與至高主權	基督的神性与至高主权
+christ_deity	resurrection	Person & Supremacy of Christ	基督的神性與至高主權	基督的神性与至高主权
+holy_spirit	trinity	The Holy Spirit & Spiritual Gifts	聖靈的同在、更新與恩賜	圣灵的同在、更新与恩赐
+holy_spirit	sanctification	The Holy Spirit & Spiritual Gifts	聖靈的同在、更新與恩賜	圣灵的同在、更新与恩赐
+holy_spirit	mission	The Holy Spirit & Spiritual Gifts	聖靈的同在、更新與恩賜	圣灵的同在、更新与恩赐
+sovereignty	god_character	God's Sovereignty & Providence	神的主權與護理	神的主权与护理
+sovereignty	hope	God's Sovereignty & Providence	神的主權與護理	神的主权与护理
+sovereignty	suffering	God's Sovereignty & Providence	神的主權與護理	神的主权与护理
+holiness	god_character	Holiness & Purity	聖潔與分別為聖	圣洁与分别为圣
+holiness	sanctification	Holiness & Purity	聖潔與分別為聖	圣洁与分别为圣
+holiness	worship	Holiness & Purity	聖潔與分別為聖	圣洁与分别为圣
+covenant	god_character	Covenant & God's Faithfulness	聖約與神的信實	圣约与神的信实
+covenant	grace	Covenant & God's Faithfulness	聖約與神的信實	圣约与神的信实
+covenant	kingdom_of_god	Covenant & God's Faithfulness	聖約與神的信實	圣约与神的信实
+sin_fall	repentance	Sin, Brokenness & Human Need	罪惡、墮落與人的需要	罪恶、堕落与人的需要
+sin_fall	grace	Sin, Brokenness & Human Need	罪惡、墮落與人的需要	罪恶、堕落与人的需要
+sin_fall	atonement	Sin, Brokenness & Human Need	罪惡、墮落與人的需要	罪恶、堕落与人的需要
+grace	faith	Grace & Unmerited Favor	恩典與白白賜下的救恩	恩典与白白赐下的救恩
+grace	justification	Grace & Unmerited Favor	恩典與白白賜下的救恩	恩典与白白赐下的救恩
+grace	mercy	Grace & Unmerited Favor	恩典與白白賜下的救恩	恩典与白白赐下的救恩
+faith	grace	Faith & Trust in God	信心與全心信靠	信心与全心信靠
+faith	justification	Faith & Trust in God	信心與全心信靠	信心与全心信靠
+faith	obedience	Faith & Trust in God	信心與全心信靠	信心与全心信靠
+repentance	forgiveness	Repentance & Returning to God	悔改與回轉歸向神	悔改与回转归向神
+repentance	sin_fall	Repentance & Returning to God	悔改與回轉歸向神	悔改与回转归向神
+repentance	humility	Repentance & Returning to God	悔改與回轉歸向神	悔改与回转归向神
+atonement	grace	The Cross & Atonement	十字架與代贖大工	十字架与代赎大工
+atonement	forgiveness	The Cross & Atonement	十字架與代贖大工	十字架与代赎大工
+atonement	resurrection	The Cross & Atonement	十字架與代贖大工	十字架与代赎大工
+justification	grace	Justification & Righteousness	因信稱義與神的義	因信称义与神的义
+justification	faith	Justification & Righteousness	因信稱義與神的義	因信称义与神的义
+justification	atonement	Justification & Righteousness	因信稱義與神的義	因信称义与神的义
+forgiveness	repentance	Forgiveness & Reconciliation	赦免與和好	赦免与和好
+forgiveness	mercy	Forgiveness & Reconciliation	赦免與和好	赦免与和好
+forgiveness	peacemaking	Forgiveness & Reconciliation	赦免與和好	赦免与和好
+resurrection	hope	Resurrection & Eternal Life	復活大能與永生盼望	复活大能与永生盼望
+resurrection	christ_deity	Resurrection & Eternal Life	復活大能與永生盼望	复活大能与永生盼望
+resurrection	new_creation	Resurrection & Eternal Life	復活大能與永生盼望	复活大能与永生盼望
+kingdom_of_god	new_creation	The Kingdom of God	神的國度（天國）	神的国度（天国）
+kingdom_of_god	mission	The Kingdom of God	神的國度（天國）	神的国度（天国）
+kingdom_of_god	discipleship	The Kingdom of God	神的國度（天國）	神的国度（天国）
+new_creation	hope	New Creation & Second Coming	新天新地與主再來	新天新地与主再来
+new_creation	resurrection	New Creation & Second Coming	新天新地與主再來	新天新地与主再来
+new_creation	kingdom_of_god	New Creation & Second Coming	新天新地與主再來	新天新地与主再来
+prayer	worship	Prayer & Intercession	禱告、祈求與代禱	祷告、祈求与代祷
+prayer	fasting	Prayer & Intercession	禱告、祈求與代禱	祷告、祈求与代祷
+prayer	anxiety_peace	Prayer & Intercession	禱告、祈求與代禱	祷告、祈求与代祷
+worship	prayer	Worship, Praise & Thanksgiving	敬拜、讚美與感恩	敬拜、赞美与感恩
+worship	gratitude	Worship, Praise & Thanksgiving	敬拜、讚美與感恩	敬拜、赞美与感恩
+worship	joy	Worship, Praise & Thanksgiving	敬拜、讚美與感恩	敬拜、赞美与感恩
+sabbath	creation	Sabbath & Spiritual Rest	安息日與靈裡安息	安息日与灵里安息
+sabbath	worship	Sabbath & Spiritual Rest	安息日與靈裡安息	安息日与灵里安息
+sabbath	anxiety_peace	Sabbath & Spiritual Rest	安息日與靈裡安息	安息日与灵里安息
+discipleship	obedience	Discipleship & Following Christ	作主門徒與背起十架	作主门徒与背起十架
+discipleship	sanctification	Discipleship & Following Christ	作主門徒與背起十架	作主门徒与背起十架
+discipleship	mission	Discipleship & Following Christ	作主門徒與背起十架	作主门徒与背起十架
+sanctification	holy_spirit	Sanctification & Spiritual Growth	成聖與屬靈生命成長	成圣与属灵生命成长
+sanctification	holiness	Sanctification & Spiritual Growth	成聖與屬靈生命成長	成圣与属灵生命成长
+sanctification	discipleship	Sanctification & Spiritual Growth	成聖與屬靈生命成長	成圣与属灵生命成长
+obedience	faith	Obedience & Surrender	順服與委身	顺服与委身
+obedience	discipleship	Obedience & Surrender	順服與委身	顺服与委身
+obedience	love_of_god	Obedience & Surrender	順服與委身	顺服与委身
+wisdom	scripture	Biblical Wisdom & Discernment	聖經智慧與屬靈分辨	圣经智慧与属灵分辨
+wisdom	humility	Biblical Wisdom & Discernment	聖經智慧與屬靈分辨	圣经智慧与属灵分辨
+wisdom	speech	Biblical Wisdom & Discernment	聖經智慧與屬靈分辨	圣经智慧与属灵分辨
+spiritual_warfare	prayer	Spiritual Warfare & Temptation	屬靈爭戰與勝過試探	属灵争战与胜过试探
+spiritual_warfare	scripture	Spiritual Warfare & Temptation	屬靈爭戰與勝過試探	属灵争战与胜过试探
+spiritual_warfare	perseverance	Spiritual Warfare & Temptation	屬靈爭戰與勝過試探	属灵争战与胜过试探
+gratitude	worship	Gratitude & Contentment	感恩與知足的秘訣	感恩与知足的秘诀
+gratitude	joy	Gratitude & Contentment	感恩與知足的秘訣	感恩与知足的秘诀
+gratitude	stewardship	Gratitude & Contentment	感恩與知足的秘訣	感恩与知足的秘诀
+fasting	prayer	Fasting & Humble Seeking	禁食與謙卑尋求神	禁食与谦卑寻求神
+fasting	repentance	Fasting & Humble Seeking	禁食與謙卑尋求神	禁食与谦卑寻求神
+fasting	humility	Fasting & Humble Seeking	禁食與謙卑尋求神	禁食与谦卑寻求神
+love_of_god	love_neighbor	Love of God & Loving One Another	神的愛與彼此相愛	神的爱与彼此相爱
+love_of_god	god_character	Love of God & Loving One Another	神的愛與彼此相愛	神的爱与彼此相爱
+love_of_god	mercy	Love of God & Loving One Another	神的愛與彼此相愛	神的爱与彼此相爱
+love_neighbor	love_of_god	Love of Neighbor, Hospitality & Enemies	愛鄰舍、接待客旅與愛仇敵	爱邻舍、接待客旅与爱仇敌
+love_neighbor	justice	Love of Neighbor, Hospitality & Enemies	愛鄰舍、接待客旅與愛仇敵	爱邻舍、接待客旅与爱仇敌
+love_neighbor	peacemaking	Love of Neighbor, Hospitality & Enemies	愛鄰舍、接待客旅與愛仇敵	爱邻舍、接待客旅与爱仇敌
+justice	mercy	Biblical Justice & Care for the Poor	聖經公義與關顧貧弱	圣经公义与关顾贫弱
+justice	image_of_god	Biblical Justice & Care for the Poor	聖經公義與關顧貧弱	圣经公义与关顾贫弱
+justice	stewardship	Biblical Justice & Care for the Poor	聖經公義與關顧貧弱	圣经公义与关顾贫弱
+mercy	grace	Mercy & Compassion	憐憫與慈心	怜悯与慈心
+mercy	justice	Mercy & Compassion	憐憫與慈心	怜悯与慈心
+mercy	forgiveness	Mercy & Compassion	憐憫與慈心	怜悯与慈心
+humility	leadership	Humility & Servant Leadership	謙卑與僕人式領導	谦卑与仆人式领导
+humility	wisdom	Humility & Servant Leadership	謙卑與僕人式領導	谦卑与仆人式领导
+humility	love_neighbor	Humility & Servant Leadership	謙卑與僕人式領導	谦卑与仆人式领导
+truth	speech	Truth, Integrity & Honesty	真理、誠實與正直	真理、诚实与正直
+truth	scripture	Truth, Integrity & Honesty	真理、誠實與正直	真理、诚实与正直
+truth	justice	Truth, Integrity & Honesty	真理、誠實與正直	真理、诚实与正直
+speech	wisdom	Power of the Tongue & Wise Speech	言語的力量與智慧口舌	言语的力量与智慧口舌
+speech	truth	Power of the Tongue & Wise Speech	言語的力量與智慧口舌	言语的力量与智慧口舌
+speech	peacemaking	Power of the Tongue & Wise Speech	言語的力量與智慧口舌	言语的力量与智慧口舌
+peacemaking	forgiveness	Peacemaking & Conflict Resolution	使人和睦與化解衝突	使人和睦与化解冲突
+peacemaking	love_neighbor	Peacemaking & Conflict Resolution	使人和睦與化解衝突	使人和睦与化解冲突
+peacemaking	unity	Peacemaking & Conflict Resolution	使人和睦與化解衝突	使人和睦与化解冲突
+stewardship	justice	Stewardship, Work & Generosity	管家職分、工作與慷慨奉獻	管家职分、工作与慷慨奉献
+stewardship	gratitude	Stewardship, Work & Generosity	管家職分、工作與慷慨奉獻	管家职分、工作与慷慨奉献
+stewardship	creation	Stewardship, Work & Generosity	管家職分、工作與慷慨奉獻	管家职分、工作与慷慨奉献
+self_control	holy_spirit	Self-Control, Patience & Gentleness	節制、忍耐與溫柔	节制、忍耐与温柔
+self_control	speech	Self-Control, Patience & Gentleness	節制、忍耐與溫柔	节制、忍耐与温柔
+self_control	wisdom	Self-Control, Patience & Gentleness	節制、忍耐與溫柔	节制、忍耐与温柔
+suffering	lament	Suffering, Trials & God's Presence	苦難、試煉與神同在	苦难、试炼与神同在
+suffering	comfort	Suffering, Trials & God's Presence	苦難、試煉與神同在	苦难、试炼与神同在
+suffering	perseverance	Suffering, Trials & God's Presence	苦難、試煉與神同在	苦难、试炼与神同在
+anxiety_peace	prayer	Anxiety, Fear & God's Peace	勝過焦慮恐懼得享真平安	胜过焦虑恐惧得享真平安
+anxiety_peace	comfort	Anxiety, Fear & God's Peace	勝過焦慮恐懼得享真平安	胜过焦虑恐惧得享真平安
+anxiety_peace	hope	Anxiety, Fear & God's Peace	勝過焦慮恐懼得享真平安	胜过焦虑恐惧得享真平安
+comfort	suffering	Comfort in Grief & Loss	哀傷失落中的安慰	哀伤失落中的安慰
+comfort	lament	Comfort in Grief & Loss	哀傷失落中的安慰	哀伤失落中的安慰
+comfort	hope	Comfort in Grief & Loss	哀傷失落中的安慰	哀伤失落中的安慰
+lament	suffering	Honest Lament & Wrestling with God	誠實哀訴與向神傾心吐意	诚实哀诉与向神倾心吐意
+lament	prayer	Honest Lament & Wrestling with God	誠實哀訴與向神傾心吐意	诚实哀诉与向神倾心吐意
+lament	comfort	Honest Lament & Wrestling with God	誠實哀訴與向神傾心吐意	诚实哀诉与向神倾心吐意
+hope	resurrection	Living Hope & Future Assurance	活潑盼望與永恆確據	活泼盼望与永恒确据
+hope	new_creation	Living Hope & Future Assurance	活潑盼望與永恆確據	活泼盼望与永恒确据
+hope	perseverance	Living Hope & Future Assurance	活潑盼望與永恆確據	活泼盼望与永恒确据
+joy	gratitude	Joy in the Lord	靠主常常喜樂	靠主常常喜乐
+joy	worship	Joy in the Lord	靠主常常喜樂	靠主常常喜乐
+joy	hope	Joy in the Lord	靠主常常喜樂	靠主常常喜乐
+perseverance	suffering	Perseverance & Running the Race	堅忍到底與奔跑天路	坚忍到底与奔跑天路
+perseverance	hope	Perseverance & Running the Race	堅忍到底與奔跑天路	坚忍到底与奔跑天路
+perseverance	spiritual_warfare	Perseverance & Running the Race	堅忍到底與奔跑天路	坚忍到底与奔跑天路
+guidance	wisdom	Guidance, Calling & God's Will	神的引領、呼召與旨意	神的引领、呼召与旨意
+guidance	prayer	Guidance, Calling & God's Will	神的引領、呼召與旨意	神的引领、呼召与旨意
+guidance	obedience	Guidance, Calling & God's Will	神的引領、呼召與旨意	神的引领、呼召与旨意
+healing	comfort	Healing, Wholeness & Restoration	醫治、整全與恢復	医治、整全与恢复
+healing	prayer	Healing, Wholeness & Restoration	醫治、整全與恢復	医治、整全与恢复
+healing	new_creation	Healing, Wholeness & Restoration	醫治、整全與恢復	医治、整全与恢复
+courage	anxiety_peace	Courage & Boldness in Witness	剛強壯膽與無畏見證	刚强壮胆与无畏见证
+courage	mission	Courage & Boldness in Witness	剛強壯膽與無畏見證	刚强壮胆与无畏见证
+courage	perseverance	Courage & Boldness in Witness	剛強壯膽與無畏見證	刚强壮胆与无畏见证
+church_body	unity	The Church as the Body of Christ	教會——基督的身體與聖殿	教会——基督的身体与圣殿
+church_body	holy_spirit	The Church as the Body of Christ	教會——基督的身體與聖殿	教会——基督的身体与圣殿
+church_body	fellowship	The Church as the Body of Christ	教會——基督的身體與聖殿	教会——基督的身体与圣殿
+unity	church_body	Unity in Diversity	在基督裡的多元合一	在基督里的多元合一
+unity	peacemaking	Unity in Diversity	在基督裡的多元合一	在基督里的多元合一
+unity	love_of_god	Unity in Diversity	在基督裡的多元合一	在基督里的多元合一
+fellowship	church_body	Fellowship, Encouragement & Bearing Burdens	團契相交、彼此勸勉與擔當重擔	团契相交、彼此劝勉与担当重担
+fellowship	love_neighbor	Fellowship, Encouragement & Bearing Burdens	團契相交、彼此勸勉與擔當重擔	团契相交、彼此劝勉与担当重担
+fellowship	hospitality	Fellowship, Encouragement & Bearing Burdens	團契相交、彼此勸勉與擔當重擔	团契相交、彼此劝勉与担当重担
+marriage	family	Marriage & Covenant Fidelity	婚姻與盟約忠貞	婚姻与盟约忠贞
+marriage	love_of_god	Marriage & Covenant Fidelity	婚姻與盟約忠貞	婚姻与盟约忠贞
+marriage	covenant	Marriage & Covenant Fidelity	婚姻與盟約忠貞	婚姻与盟约忠贞
+family	marriage	Family, Parenting & Generations	家庭、教養兒女與世代傳承	家庭、教养儿女与世代传承
+family	wisdom	Family, Parenting & Generations	家庭、教養兒女與世代傳承	家庭、教养儿女与世代传承
+family	love_neighbor	Family, Parenting & Generations	家庭、教養兒女與世代傳承	家庭、教养儿女与世代传承
+leadership	humility	Godly Leadership & Shepherding	敬虔領導與牧養群羊	敬虔领导与牧养群羊
+leadership	church_body	Godly Leadership & Shepherding	敬虔領導與牧養群羊	敬虔领导与牧养群羊
+leadership	wisdom	Godly Leadership & Shepherding	敬虔領導與牧養群羊	敬虔领导与牧养群羊
+mission	kingdom_of_god	Global Mission & Evangelism	普世宣教與大使命	普世宣教与大使命
+mission	holy_spirit	Global Mission & Evangelism	普世宣教與大使命	普世宣教与大使命
+mission	courage	Global Mission & Evangelism	普世宣教與大使命	普世宣教与大使命
+citizenship	justice	Faith, Civic Responsibility & Dual Citizenship	信仰、公民責任與天國國民	信仰、公民责任与天国国民
+citizenship	peacemaking	Faith, Civic Responsibility & Dual Citizenship	信仰、公民責任與天國國民	信仰、公民责任与天国国民
+citizenship	kingdom_of_god	Faith, Civic Responsibility & Dual Citizenship	信仰、公民責任與天國國民	信仰、公民责任与天国国民
+baptism_supper	atonement	Baptism & the Lord's Supper	洗禮與主餐（聖餐）	洗礼与主餐（圣餐）
+baptism_supper	resurrection	Baptism & the Lord's Supper	洗禮與主餐（聖餐）	洗礼与主餐（圣餐）
+baptism_supper	church_body	Baptism & the Lord's Supper	洗禮與主餐（聖餐）	洗礼与主餐（圣餐）
+hospitality	love_neighbor	Hospitality & Welcoming the Stranger	慷慨接待與關懷客旅	慷慨接待与关怀客旅
+hospitality	fellowship	Hospitality & Welcoming the Stranger	慷慨接待與關懷客旅	慷慨接待与关怀客旅
+hospitality	stewardship	Hospitality & Welcoming the Stranger	慷慨接待與關懷客旅	慷慨接待与关怀客旅
